@@ -6,6 +6,7 @@
 <title>Pacific SD | Premium San Diego Rentals</title>
 <style>
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{margin:0;background:#f8f4e8;color:#262626;font-family:Arial,Helvetica,sans-serif}
 header{background:#06452e;color:#fff8e6;padding:24px 7%;display:flex;justify-content:space-between;align-items:center}
 .logo{font-family:Georgia,serif;font-size:27px;font-weight:bold;font-style:italic}
@@ -14,7 +15,7 @@ nav{font-size:12px;letter-spacing:2px}
 .eyebrow{font-size:11px;letter-spacing:4px;text-transform:uppercase}
 h1{font-family:Georgia,serif;font-size:clamp(55px,10vw,110px);font-weight:normal;letter-spacing:-3px;margin:20px 0}
 .hero p{font-size:16px;line-height:1.8;max-width:490px;margin:0 auto 32px;color:#e2e8df}
-.btn{display:inline-block;padding:17px 34px;border-radius:3px;background:#fff8e6;color:#06452e;text-decoration:none;font-size:12px;font-weight:bold;letter-spacing:2px}
+.btn{display:inline-block;padding:17px 34px;border-radius:3px;background:#fff8e6;color:#06452e;text-decoration:none;font-size:12px;font-weight:bold;letter-spacing:2px;border:1px solid #06452e;cursor:pointer;text-align:center}
 .section{padding:75px 8%;max-width:1100px;margin:auto}
 .label{font-size:11px;letter-spacing:3px;color:#527564;text-transform:uppercase}
 h2{font-family:Georgia,serif;font-size:clamp(32px,5vw,52px);font-weight:normal;line-height:1.15}
@@ -22,35 +23,185 @@ h2{font-family:Georgia,serif;font-size:clamp(32px,5vw,52px);font-weight:normal;l
 .features{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0}
 .feature{border:1px solid #c8d1c7;padding:12px 17px;font-size:12px;color:#06452e}
 .darkbtn{background:#06452e;color:#fff8e6}
+.booking-options{display:flex;flex-wrap:wrap;gap:15px;margin-top:30px}
+.booking-note{font-size:12px;color:#777;margin-top:15px;line-height:1.6}
+.form-section{background:#eaece4;padding:75px 8%}
+.form-container{max-width:700px;margin:auto}
+.form-container h2{margin-bottom:15px}
+form{margin-top:35px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.form-group{margin-bottom:20px}
+label{display:block;font-size:12px;letter-spacing:1px;margin-bottom:9px;color:#06452e;font-weight:bold}
+input,textarea{width:100%;padding:15px;border:1px solid #c8d1c7;border-radius:3px;background:#fffdf8;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#262626}
+input:focus,textarea:focus{outline:2px solid #527564;outline-offset:1px}
+textarea{min-height:120px;resize:vertical}
+.submit-btn{width:100%;padding:18px;background:#06452e;color:#fff8e6;border:0;border-radius:3px;font-size:12px;font-weight:bold;letter-spacing:2px;cursor:pointer}
+.submit-btn:hover,.darkbtn:hover{background:#0b6244}
+.form-disclaimer{font-size:12px;color:#777;line-height:1.6;margin-top:15px}
 footer{background:#063b29;color:#fff8e6;padding:32px 8%;display:flex;justify-content:space-between;gap:15px;font-size:12px}
-@media(max-width:500px){.hero{padding:75px 20px 85px}.section{padding:55px 7%}footer{flex-direction:column}}
+@media(max-width:500px){
+.hero{padding:75px 20px 85px}
+.section{padding:55px 7%}
+.form-section{padding:55px 7%}
+.form-row{grid-template-columns:1fr;gap:0}
+.booking-options{flex-direction:column}
+.booking-options .btn{width:100%}
+footer{flex-direction:column}
+}
 </style>
 </head>
 <body>
+
 <header>
 <div class="logo">Pacific SD</div>
 <nav>SAN DIEGO, CA</nav>
 </header>
+
 <main>
+
 <section class="hero">
 <div class="eyebrow">Premium Electric Rentals</div>
 <h1>Drive Different.</h1>
-<p>Experience San Diego with a full self-driving, electric experience. Effortless, modern, and distinctly premium.</p>
-<a class="btn" href="#vehicle">EXPLORE THE VEHICLES</a>
+<p>Experience San Diego with a Full Self-Driving capable electric vehicle. Effortless, modern, and distinctly premium.</p>
+<a class="btn" href="#vehicle">EXPLORE THE VEHICLE</a>
 </section>
+
 <section class="section" id="vehicle">
+
 <div class="label">The Collection / 01</div>
+
 <h2>2026 Tesla Model 3<br>Premium Long Range</h2>
-<p class="description">Discover San Diego in a premium black-on-black Tesla Model 3. Enjoy long-range electric performance, Full Self-Driving, and available unlimited Supercharging options.</p>
+
+<p class="description">
+Discover San Diego in a premium black-on-black Tesla Model 3.
+Enjoy long-range electric performance, Full Self-Driving capability,
+and available unlimited Supercharging options.
+</p>
+
 <div class="features">
 <span class="feature">Long Range</span>
 <span class="feature">Black-on-Black</span>
 <span class="feature">Full Self-Driving</span>
 <span class="feature">Supercharging Options</span>
 </div>
-<a class="btn darkbtn" href="https://turo.com/" target="_blank" rel="noopener noreferrer">BOOK ON TURO ↗</a>
+
+<div class="booking-options">
+
+<a class="btn darkbtn"
+href="https://turo.com/us/en/car-rental/united-states/san-diego-ca/tesla/model-3/3779282"
+target="_blank"
+rel="noopener noreferrer">
+BOOK ON TURO ↗
+</a>
+
+<a class="btn" href="#private-booking">
+REQUEST PRIVATE BOOKING
+</a>
+
+</div>
+
+<p class="booking-note">
+Book instantly through Turo or submit a private rental inquiry.
+</p>
+
 </section>
+
+<section class="form-section" id="private-booking">
+
+<div class="form-container">
+
+<div class="label">Private Rental Inquiries</div>
+
+<h2>Reserve Your Experience.</h2>
+
+<p class="description">
+Interested in renting directly? Share your preferred dates and
+we'll get back to you with availability and rental details.
+</p>
+
+<form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+<input type="hidden" name="_subject" value="New Pacific SD Private Booking Inquiry">
+<input type="hidden" name="vehicle" value="2026 Tesla Model 3 Premium Long Range">
+
+<div class="form-row">
+
+<div class="form-group">
+<label for="name">FULL NAME *</label>
+<input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" required>
+</div>
+
+<div class="form-group">
+<label for="email">EMAIL ADDRESS *</label>
+<input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+</div>
+
+</div>
+
+<div class="form-group">
+<label for="phone">PHONE NUMBER</label>
+<input type="tel" id="phone" name="phone" placeholder="(555) 555-5555" autocomplete="tel">
+</div>
+
+<div class="form-row">
+
+<div class="form-group">
+<label for="pickup">PICKUP DATE *</label>
+<input type="date" id="pickup" name="pickup_date" required>
+</div>
+
+<div class="form-group">
+<label for="return">RETURN DATE *</label>
+<input type="date" id="return" name="return_date" required>
+</div>
+
+</div>
+
+<div class="form-group">
+<label for="message">ADDITIONAL DETAILS</label>
+<textarea id="message" name="message" placeholder="Pickup location, questions, or special requests..."></textarea>
+</div>
+
+<button class="submit-btn" type="submit">
+SEND BOOKING REQUEST
+</button>
+
+<p class="form-disclaimer">
+Submitting this form is an inquiry only and does not confirm a reservation.
+Availability, pricing, rental terms, and eligibility will be confirmed separately.
+</p>
+
+</form>
+
+</div>
+</section>
+
 </main>
-<footer><span>Pacific SD © 2026</span><span>San Diego, California</span></footer>
+
+<footer>
+<span>Pacific SD © 2026</span>
+<span>San Diego, California</span>
+</footer>
+
+<script>
+const pickup = document.getElementById('pickup');
+const returnDate = document.getElementById('return');
+
+const today = new Date();
+const localToday = new Date(
+  today.getTime() - today.getTimezoneOffset() * 60000
+).toISOString().split('T')[0];
+
+pickup.min = localToday;
+returnDate.min = localToday;
+
+pickup.addEventListener('change', function() {
+  returnDate.min = pickup.value || localToday;
+  if (returnDate.value && returnDate.value < returnDate.min) {
+    returnDate.value = '';
+  }
+});
+</script>
+
 </body>
 </html>
