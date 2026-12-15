@@ -124,6 +124,25 @@ h2 {
   line-height: 1.15;
 }
 
+/* VEHICLE PHOTO */
+
+.vehicle-photo {
+  width: 100%;
+  margin: 30px 0;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #e5e5e5;
+}
+
+.vehicle-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: cover;
+  object-position: center;
+}
+
 .description {
   line-height: 1.8;
   color: #656565;
@@ -144,7 +163,7 @@ h2 {
   color: #06452e;
 }
 
-/* BOOKING BUTTONS */
+/* BOOKING OPTIONS */
 
 .booking-options {
   display: flex;
@@ -265,13 +284,16 @@ footer {
 /* MOBILE */
 
 @media (max-width: 500px) {
-
   .hero {
     padding: 75px 20px 85px;
   }
 
   .section {
     padding: 55px 7%;
+  }
+
+  .vehicle-photo img {
+    max-height: 320px;
   }
 
   .form-section {
@@ -295,7 +317,6 @@ footer {
     flex-direction: column;
   }
 }
-
 </style>
 </head>
 
@@ -344,6 +365,18 @@ footer {
     Premium Long Range
   </h2>
 
+  <!-- TESLA PHOTO -->
+
+  <div class="vehicle-photo">
+    <img
+      src="images/tesla-model-3.jpg"
+      alt="Black Tesla Model 3 overlooking the Golden Gate Bridge at sunset"
+      loading="lazy"
+    >
+  </div>
+
+  <!-- VEHICLE DESCRIPTION -->
+
   <p class="description">
     Discover San Diego in one of our new premium black-on-black
     Tesla Model 3's. Enjoy long-range electric performance,
@@ -351,27 +384,21 @@ footer {
     Supercharging options.
   </p>
 
+  <!-- FEATURES -->
+
   <div class="features">
 
-    <span class="feature">
-      Long Range
-    </span>
+    <span class="feature">Long Range</span>
 
-    <span class="feature">
-      Black-on-Black
-    </span>
+    <span class="feature">Black-on-Black</span>
 
-    <span class="feature">
-      Full Self-Driving
-    </span>
+    <span class="feature">Full Self-Driving</span>
 
-    <span class="feature">
-      Supercharging Options
-    </span>
+    <span class="feature">Supercharging Options</span>
 
   </div>
 
-  <!-- BOOKING OPTIONS -->
+  <!-- BOOKING BUTTONS -->
 
   <div class="booking-options">
 
@@ -442,9 +469,7 @@ footer {
 
         <div class="form-group">
 
-          <label for="name">
-            FULL NAME *
-          </label>
+          <label for="name">FULL NAME *</label>
 
           <input
             type="text"
@@ -459,9 +484,7 @@ footer {
 
         <div class="form-group">
 
-          <label for="email">
-            EMAIL ADDRESS *
-          </label>
+          <label for="email">EMAIL ADDRESS *</label>
 
           <input
             type="email"
@@ -480,9 +503,7 @@ footer {
 
       <div class="form-group">
 
-        <label for="phone">
-          PHONE NUMBER
-        </label>
+        <label for="phone">PHONE NUMBER</label>
 
         <input
           type="tel"
@@ -500,9 +521,7 @@ footer {
 
         <div class="form-group">
 
-          <label for="pickup">
-            PICKUP DATE *
-          </label>
+          <label for="pickup">PICKUP DATE *</label>
 
           <input
             type="date"
@@ -515,9 +534,7 @@ footer {
 
         <div class="form-group">
 
-          <label for="return">
-            RETURN DATE *
-          </label>
+          <label for="return">RETURN DATE *</label>
 
           <input
             type="date"
@@ -534,9 +551,7 @@ footer {
 
       <div class="form-group">
 
-        <label for="message">
-          ADDITIONAL DETAILS
-        </label>
+        <label for="message">ADDITIONAL DETAILS</label>
 
         <textarea
           id="message"
@@ -548,10 +563,7 @@ footer {
 
       <!-- SUBMIT -->
 
-      <button
-        class="submit-btn"
-        type="submit"
-      >
+      <button class="submit-btn" type="submit">
         SEND BOOKING REQUEST
       </button>
 
@@ -572,21 +584,13 @@ footer {
 <!-- FOOTER -->
 
 <footer>
-
-  <span>
-    Ponch © 2026
-  </span>
-
-  <span>
-    San Diego, California
-  </span>
-
+  <span>Ponch © 2026</span>
+  <span>San Diego, California</span>
 </footer>
 
 <!-- DATE VALIDATION -->
 
 <script>
-
 const pickup = document.getElementById('pickup');
 const returnDate = document.getElementById('return');
 
@@ -600,18 +604,12 @@ pickup.min = localToday;
 returnDate.min = localToday;
 
 pickup.addEventListener('change', function() {
-
   returnDate.min = pickup.value || localToday;
 
-  if (
-    returnDate.value &&
-    returnDate.value < returnDate.min
-  ) {
+  if (returnDate.value && returnDate.value < returnDate.min) {
     returnDate.value = '';
   }
-
 });
-
 </script>
 
 </body>
